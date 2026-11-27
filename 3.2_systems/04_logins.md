@@ -9,7 +9,7 @@ Learn about **detective security controls**.
 ## Step 1 – View authentication logs
 
 ```bash
-sudo cat /var/log/auth.log
+sudo  journalctl -u ssh -n --no-pager
 ```
 
 ## Step 2 – Search for login attempts
