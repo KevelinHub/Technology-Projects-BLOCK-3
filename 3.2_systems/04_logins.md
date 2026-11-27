@@ -9,17 +9,17 @@ Learn about **detective security controls**.
 ## Step 1 – View authentication logs
 
 ```bash
-sudo cat /var/log/auth.log
+sudo  journalctl -u ssh -n --no-pager
 ```
 
 ## Step 2 – Search for login attempts
-```bash
-grep "Failed password" /var/log/auth.log
+```bashog
+sudo  journalctl -u ssh -n --no-pager | grep -1 'failed password' 
 ```
 
 ## Step 3 – View recent logins
 ```bash
-last
+sudo  journalctl -u ssh -n --no-pager | grep -1 'accept' | tail -n 10
 ```
 
 ## Questions
